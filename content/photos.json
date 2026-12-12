@@ -1,0 +1,78 @@
+{
+  "notes": [
+    {
+      "index": "01",
+      "kind": "LIFE",
+      "place": "南京",
+      "date": "",
+      "title": "奥特曼",
+      "caption": "奥特曼人间体来了",
+      "image": "/photos/life-01.webp",
+      "alt": "Kua!!!",
+      "span": 6,
+      "ratio": "square"
+    },
+    {
+      "index": "02",
+      "kind": "LANDSCAPE",
+      "place": "四川·成都",
+      "date": "2026.07",
+      "title": "在路上",
+      "caption": "letsgo",
+      "imagePrompt": "",
+      "imageSize": "portrait_4_3",
+      "alt": "「下一站去哪」-与弟通行",
+      "span": 6,
+      "ratio": "wide",
+      "image": "/photos/photo-02.webp"
+    },
+    {
+      "index": "03",
+      "kind": "LIFE",
+      "place": "嘉兴·乌镇",
+      "date": "2026.11",
+      "title": "被风吹起的蓝",
+      "caption": "与乌镇邂逅一个秋",
+      "image": "/photos/life-02.webp",
+      "alt": "扎染",
+      "span": 4,
+      "ratio": "square"
+    },
+    {
+      "index": "04",
+      "kind": "LIFE",
+      "place": "山东·泰山",
+      "date": "",
+      "title": "Top",
+      "caption": "",
+      "image": "/photos/life-03.webp",
+      "alt": "",
+      "span": 5,
+      "ratio": "tall"
+    },
+    {
+      "index": "06",
+      "kind": "LIFE",
+      "place": "四川·九寨沟",
+      "date": "",
+      "title": "跳进夏天",
+      "caption": "",
+      "image": "/photos/life-04.webp",
+      "alt": "马里奥",
+      "span": 6,
+      "ratio": "wide"
+    },
+    {
+      "index": "09",
+      "kind": "LIFE",
+      "place": "四川·九寨沟",
+      "date": "",
+      "title": "Be Water",
+      "caption": "",
+      "image": "/photos/life-05.webp",
+      "alt": "上善若水",
+      "span": 5,
+      "ratio": "square"
+    }
+  ]
+}

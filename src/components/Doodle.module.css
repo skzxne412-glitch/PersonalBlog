@@ -1,0 +1,10 @@
+.checker {
+  background-color: var(--color-cream);
+  background-image: conic-gradient(
+    var(--color-red) 25%,
+    transparent 0 50%,
+    var(--color-red) 0 75%,
+    transparent 0
+  );
+  background-position: 0 0;
+}

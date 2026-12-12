@@ -1,0 +1,65 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex: none;
+}
+
+.mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--color-blue);
+  border-radius: 10px;
+  transform: rotate(-5deg);
+  transition: transform 0.4s var(--ease);
+}
+
+.mark svg {
+  width: 21px;
+  height: 21px;
+}
+
+.brand:hover .mark {
+  transform: rotate(7deg) scale(1.05);
+}
+
+.text {
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  color: var(--color-blue);
+  white-space: nowrap;
+}
+
+.short {
+  display: none;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-blue);
+}
+
+.light .text,
+.light .short {
+  color: var(--color-cream);
+}
+
+@media (max-width: 620px) {
+  .text {
+    display: none;
+  }
+
+  .short {
+    display: inline;
+  }
+
+  .mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+  }
+}

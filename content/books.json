@@ -1,0 +1,87 @@
+{
+  "currentlyReading": {
+    "bookId": "siddhartha",
+    "progress": 100,
+    "thought": "「知识可以传授，智慧却不能。」合上书的那一刻，我把这句话抄进了本子里。"
+  },
+  "books": [
+    {
+      "id": "rich-dad-poor-dad",
+      "title": "富爸爸穷爸爸",
+      "titleEn": "RICH DAD POOR DAD",
+      "author": "罗伯特·清崎",
+      "year": "1997",
+      "isbn": "",
+      "cover": "/books/rich-dad-poor-dad.webp",
+      "jacket": "clay",
+      "status": "已读",
+      "note": "它把“资产”和“负债”讲得足够直白：让钱替你工作，而不是替钱工作。读完最大的改变，是开始认真看自己的现金流。",
+      "excerpt": "“富人买入资产，穷人只有支出，中产买入自以为是资产的负债。”"
+    },
+    {
+      "id": "cognitive-awakening",
+      "title": "认知觉醒",
+      "titleEn": "COGNITIVE AWAKENING",
+      "author": "周岭",
+      "year": "2020",
+      "isbn": "",
+      "cover": "/books/cognitive-awakening.webp",
+      "jacket": "forest",
+      "status": "已读",
+      "note": "关于专注、元认知与舒适区边缘的一本书。它没有给捷径，而是提醒：真正的成长发生在“稍微有点难”的地方。",
+      "excerpt": "“在舒适区的边缘持续练习，成长才会真正发生。”"
+    },
+    {
+      "id": "siddhartha",
+      "title": "悉达多",
+      "titleEn": "SIDDHARTHA",
+      "author": "赫尔曼·黑塞",
+      "year": "1922",
+      "isbn": "",
+      "cover": "/books/siddhartha.webp",
+      "jacket": "sand",
+      "status": "已读",
+      "note": "一个人用一生去学习“如何倾听”的故事。智慧无法被传授，只能被经历——这大概是全书最温柔，也最残酷的地方。",
+      "excerpt": "“知识可以传授，智慧却不能。”"
+    },
+    {
+      "id": "a-dog-called-money",
+      "title": "小狗钱钱",
+      "titleEn": "A DOG CALLED MONEY",
+      "author": "博多·舍费尔",
+      "year": "2000",
+      "isbn": "",
+      "cover": "/books/a-dog-called-money.webp",
+      "jacket": "ink",
+      "status": "已读",
+      "note": "用一只会说话的小狗讲理财，却讲得比很多大部头都清楚：记录成功、设定目标、让钱生钱。",
+      "excerpt": "“你是否能挣到钱，最关键的是你的自信程度。”"
+    },
+    {
+      "id": "unbearable-lightness",
+      "title": "不能承受的生命之轻",
+      "titleEn": "THE UNBEARABLE LIGHTNESS OF BEING",
+      "author": "米兰·昆德拉",
+      "year": "1984",
+      "isbn": "",
+      "cover": "/books/unbearable-lightness.webp",
+      "jacket": "clay",
+      "status": "已读",
+      "note": "轻与重、偶然与必然。读完很久之后，仍会想起“非如此不可”——我们如何为自己的选择赋予重量。",
+      "excerpt": "“最沉重的负担，同时也是最强盛的生命力的影像。”"
+    },
+    {
+      "id": "the-lady-of-the-camellias",
+      "title": "茶花女",
+      "titleEn": "THE LADY OF THE CAMELLIAS",
+      "author": "小仲马",
+      "year": "1848",
+      "isbn": "",
+      "cover": "/books/the-lady-of-the-camellias.webp",
+      "jacket": "forest",
+      "status": "已读",
+      "note": "一个关于爱与牺牲的旧故事，却因为真诚而不过时。玛格丽特的悲剧，更多来自她被凝视的方式，而不是她本身。",
+      "excerpt": "“赢得一颗没有谈过恋爱的心，就像进入一座没有设防的城市。”"
+    }
+  ]
+}

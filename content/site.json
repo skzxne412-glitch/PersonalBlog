@@ -1,0 +1,33 @@
+{
+  "site": {
+    "name": "THE PERSONAL ARCHIVE",
+    "shortName": "ARCHIVE",
+    "tagline": "A collection of things that make me, me.",
+    "taglineCn": "生活仍在继续，记录从未停止。",
+    "description": "记录生活 · 探索技术 · 保持好奇的个人数字档案馆。项目、文字、阅读与影像，各自归档。",
+    "est": "EST. 2026",
+    "email": "3589693891@qq.com",
+    "location": "CHINA · 中国"
+  },
+  "socialLinks": [
+    {
+      "label": "GITHUB",
+      "value": "https://github.com/skzxne412-glitch",
+      "href": "https://github.com"
+    },
+    {
+      "label": "EMAIL",
+      "value": "3589693891@qq.com",
+      "href": "mailto:hello@personalarchive.studio"
+    }
+  ],
+  "world": {
+    "snapshot": {
+      "image": "/photos/world-snapshot-1797081968240.webp",
+      "imagePrompt": "still life photograph of an open notebook with handwritten pages, a fountain pen and dried eucalyptus branches on warm linen, soft daylight from the left, muted earthy palette, 35mm film grain, editorial still life, no people, no text",
+      "imageSize": "portrait_4_3",
+      "alt": "摊开的笔记本、钢笔与干花",
+      "caption": "FIG. 01 · 书桌 · 某个普通的下午"
+    }
+  }
+}

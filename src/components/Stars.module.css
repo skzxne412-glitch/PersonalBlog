@@ -1,0 +1,21 @@
+.stars {
+  position: relative;
+  display: inline-flex;
+  font-family: var(--font-display);
+  font-size: var(--star-size, 13px);
+  letter-spacing: 0.16em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.base {
+  color: rgba(33, 85, 232, 0.2);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  width: var(--fill, 0%);
+  color: var(--color-red);
+}
