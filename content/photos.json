@@ -73,6 +73,45 @@
       "alt": "上善若水",
       "span": 5,
       "ratio": "square"
+    },
+    {
+      "index": "10",
+      "kind": "LIFE",
+      "place": "北京·天坛",
+      "date": "2026.02",
+      "title": "老北京",
+      "caption": "绕不开解不开北京的缘儿",
+      "alt": "老北京",
+      "span": 5,
+      "ratio": "wide",
+      "image": "/photos/photo-10.webp",
+      "imagePrompt": ""
+    },
+    {
+      "index": "11",
+      "kind": "LIFE",
+      "place": "江西·婺源",
+      "date": "",
+      "title": "撞南墙",
+      "caption": "",
+      "alt": "可能我撞了南墙才能回头吧",
+      "span": 5,
+      "ratio": "wide",
+      "image": "/photos/photo-11.webp",
+      "imagePrompt": ""
+    },
+    {
+      "index": "12",
+      "kind": "LIFE",
+      "place": "浙江·千岛湖",
+      "date": "",
+      "title": "天屿山",
+      "caption": "",
+      "alt": "20岁和朋友的盛夏",
+      "span": 5,
+      "ratio": "wide",
+      "image": "/photos/photo-12.webp",
+      "imagePrompt": ""
     }
   ]
 }
