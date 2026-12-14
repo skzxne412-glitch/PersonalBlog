@@ -82,6 +82,72 @@
       "status": "已读",
       "note": "一个关于爱与牺牲的旧故事，却因为真诚而不过时。玛格丽特的悲剧，更多来自她被凝视的方式，而不是她本身。",
       "excerpt": "“赢得一颗没有谈过恋爱的心，就像进入一座没有设防的城市。”"
+    },
+    {
+      "id": "ten-day-ultimatum",
+      "title": "十日终焉",
+      "titleEn": "TEN DAY ULTIMATUM",
+      "author": "杀虫队队员",
+      "year": "2022",
+      "isbn": "",
+      "cover": "/books/ten-day-ultimatum.webp",
+      "jacket": "sand",
+      "status": "已读",
+      "note": "三百多万字的无限流，读到最后才发觉，真正可怕的是人在规则里慢慢长出的另一副面孔。齐夏把所有真心都推得很远，是为了让它们活下来。",
+      "excerpt": "“我叫齐夏，山东人，是一个职业骗子。”"
+    },
+    {
+      "id": "the-litchi-road",
+      "title": "长安的荔枝",
+      "titleEn": "THE LITCHI ROAD",
+      "author": "马伯庸",
+      "year": "2022",
+      "isbn": "",
+      "cover": "/books/the-litchi-road.webp",
+      "jacket": "ink",
+      "status": "已读",
+      "note": "荔枝一日色变，两日香变，三日味变，一个小吏就这样被一纸差事逼到绝境。上面轻飘飘一句话，落到下面就是一个人拼尽全力的奔波，读完心里发凉。",
+      "excerpt": "“就算失败，我也想知道，自己倒在距离终点多远的地方。”"
+    },
+    {
+      "id": "taibai-jinxing",
+      "title": "太白金星有点烦",
+      "titleEn": "THE TROUBLES OF TAIBAI JINXING",
+      "author": "马伯庸",
+      "year": "2023",
+      "isbn": "",
+      "cover": "/books/taibai-jinxing.webp",
+      "jacket": "clay",
+      "status": "已读",
+      "note": "把西天取经重排成一场项目：报销、汇报、人情、背锅。看李长庚在天庭和灵山之间来回打太极，才明白“超脱因果”四个字有多难。",
+      "excerpt": "“超脱因果，不是不沾因果，而是只存己念；太上忘情，也不是无情无欲，而是唯修自身。”"
+    },
+    {
+      "id": "bitter-journey",
+      "title": "文化苦旅",
+      "titleEn": "A BITTER JOURNEY THROUGH CULTURE",
+      "author": "余秋雨",
+      "year": "1992",
+      "isbn": "",
+      "cover": "/books/bitter-journey.webp",
+      "jacket": "forest",
+      "status": "已读",
+      "note": "跟着他从莫高窟走到天一阁，才知道“苦旅”苦的不是路，而是眼看文明被风沙和人心反复消耗。写敦煌的那一章，我读得很慢。",
+      "excerpt": "“再小的个子，也能给沙漠留下长长的身影；再小的人物，也能让历史吐出重重的叹息。”"
+    },
+    {
+      "id": "steve-jobs",
+      "title": "乔布斯传",
+      "titleEn": "STEVE JOBS",
+      "author": "沃尔特·艾萨克森",
+      "year": "2011",
+      "isbn": "",
+      "cover": "/books/steve-jobs.webp",
+      "jacket": "sand",
+      "status": "在读",
+      "progress": 66,
+      "note": "极客、嬉皮士、非主流文化一起涌进脑子。读到三分之二，我开始反问自己在学校里到底在做什么，又为了什么。剩下的三分之一，就先放在那里吧。",
+      "excerpt": "“你的时间有限，不要浪费在重复别人的生活上。”"
     }
   ]
 }
